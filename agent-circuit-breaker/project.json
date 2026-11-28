@@ -9,7 +9,7 @@
   "version": "1.7.3",
   "status": "Beta",
   "reviewed_on": "2026-11-28",
-  "source_commit": "fb51e3ba3030cfe864c182d07e71bb0f73692ba9",
+  "source_commit": "7c04c3900460a633400bd1b6b5d0a5cca2df9f20",
   "repository": "https://github.com/sagarchhatrala/agent-circuit-breaker",
   "directory_listings": [
     {

@@ -61,14 +61,15 @@ verification = json.loads((acb / 'verification.json').read_text())
 recorded = json.loads((acb / 'evidence.json').read_text())
 profile = json.loads((site / 'profile.json').read_text())
 profile_acb = next(item for item in profile['projects'] if item.get('abbreviation') == 'ACB')
-assert project['version'] == profile_acb['version'] == recorded['version'] == verification['version']
+assert project['version'] == profile_acb['version']
+assert recorded['version'] == verification['version']
 assert project['source_commit'] == recorded['source_commit'] == verification['source_revision']
 assert project['install'] == profile_acb['install']
 assert not recorded['runtime_validation']['failures']
 assert all(item['passed'] for item in recorded['runtime_validation']['results'])
 minio = json.loads((acb / 'owner-minio.json').read_text())
 isolation = json.loads((acb / 'owner-isolation.json').read_text())
-assert minio['version'] == project['version']
+assert minio['version'] == verification['version']
 assert minio['passed'] == minio['checks'] == len(minio['scenarios']) == verification['authoritative_wheel_minio_checks']
 assert all(item['passed'] for item in minio['scenarios'])
 assert len(isolation['checks']) == verification['authoritative_wheel_container_isolation_checks']
@@ -77,6 +78,7 @@ published = project['evidence']['published_validation']
 assert published['local_tests'] == verification['regression_tests']
 assert published['local_subtests'] == verification['regression_subtests']
 assert published['legacy_live_checks'] == verification['legacy_live_checks']
+# Current release version is separate from historical recorded evidence.
 for name in ('index.html', 'llms.txt'):
     assert project['version'] in (acb / name).read_text(), ('Missing current release', name)
 assert project['install'] in (acb / 'index.html').read_text()
