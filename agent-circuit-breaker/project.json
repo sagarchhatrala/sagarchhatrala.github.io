@@ -6,10 +6,10 @@
     "name": "Sagar Chhatrala",
     "url": "https://sagarchhatrala.github.io/"
   },
-  "version": "1.7.2",
+  "version": "1.7.3",
   "status": "Beta",
-  "reviewed_on": "2026-11-11",
-  "source_commit": "7c04c3900460a633400bd1b6b5d0a5cca2df9f20",
+  "reviewed_on": "2026-11-28",
+  "source_commit": "fb51e3ba3030cfe864c182d07e71bb0f73692ba9",
   "repository": "https://github.com/sagarchhatrala/agent-circuit-breaker",
   "directory_listings": [
     {
@@ -22,8 +22,8 @@
   "language": "Python",
   "requires_python": ">=3.11",
   "default_runtime_dependencies": [],
-  "install": "python -m pip install agent-circuit-breaker==1.7.2",
-  "summary": "Deterministic runtime authorization with a separate owner service for file, SQLite and S3 operations, exact approvals, cumulative effect budgets, and signed execution evidence.",
+  "install": "python -m pip install agent-circuit-breaker==1.7.3",
+  "summary": "Deterministic runtime authorization with signed bounded agent warrants, capability attenuation, just-in-time capabilities, offline-verifiable execution manifests, F1-F6 state-machine fixes, a separate owner service for file/SQLite/S3 operations, exact approvals, cumulative effect budgets, and signed execution evidence.",
   "decisions": [
     "ALLOW",
     "BLOCK",
@@ -176,19 +176,19 @@
     },
     "source_commit": "7c04c3900460a633400bd1b6b5d0a5cca2df9f20",
     "release_demo_version": "1.7.0",
-    "release_demo_scope": "Historical five-scene recording. Demo command remains available in 1.7.2; video does not demonstrate owner service."
+    "release_demo_scope": "Historical five-scene recording. Demo command remains available in 1.7.3; video does not demonstrate owner service or v1.7.3 authority."
   },
   "documentation": {
-    "enforcement_matrix": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/ADAPTER_ENFORCEMENT_MATRIX.md",
-    "runtime_hardening": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/RUNTIME_PRODUCTION_HARDENING.md",
-    "security_model": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/SECURITY_MODEL.md",
-    "workflow_security": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/WORKFLOW_SECURITY.md",
-    "integrations": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/integrations/README.md",
-    "demo": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/DEMO.md",
-    "validation": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/validation/v1.7.2-results.md",
-    "owner_service": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/OWNER_SERVICE.md",
-    "linux_deployment": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/examples/owner/README.md",
-    "security_fixes": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/releases/v1.7.1.md"
+    "enforcement_matrix": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/ADAPTER_ENFORCEMENT_MATRIX.md",
+    "runtime_hardening": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/RUNTIME_PRODUCTION_HARDENING.md",
+    "security_model": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/SECURITY_MODEL.md",
+    "workflow_security": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/WORKFLOW_SECURITY.md",
+    "integrations": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/integrations/README.md",
+    "demo": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/DEMO.md",
+    "validation": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/validation/v1.7.2-results.md",
+    "owner_service": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/OWNER_SERVICE.md",
+    "linux_deployment": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/examples/owner/README.md",
+    "security_fixes": "https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/releases/v1.7.1.md"
   },
   "demo": "agent-circuit-breaker demo",
   "typed_workflow_platforms": [
@@ -196,9 +196,11 @@
     "macOS"
   ],
   "release": {
-    "url": "https://github.com/sagarchhatrala/agent-circuit-breaker/releases/tag/v1.7.2",
-    "published_on": "2026-11-09",
-    "pypi": "https://pypi.org/project/agent-circuit-breaker/1.7.2/",
-    "verification": "./verification.json"
+    "url": "https://github.com/sagarchhatrala/agent-circuit-breaker/releases/tag/v1.7.3",
+    "published_on": "2026-11-28",
+    "pypi": "https://pypi.org/project/agent-circuit-breaker/1.7.3/",
+    "verification": "https://github.com/sagarchhatrala/agent-circuit-breaker/releases/tag/v1.7.3",
+    "publish_workflow": "https://github.com/sagarchhatrala/agent-circuit-breaker/actions/runs/46147991884",
+    "v1_7_2_verification": "./verification.json"
   }
 }

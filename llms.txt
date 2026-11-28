@@ -25,7 +25,7 @@
 
 ### Agent Circuit Breaker (ACB)
 
-A published beta Python package (v1.7.2, released November 9, 2026) for deterministic runtime authorization. Install: `python -m pip install agent-circuit-breaker==1.7.2`.
+A published beta Python package (v1.7.3, released November 28, 2026) for deterministic runtime authorization. Install: `python -m pip install agent-circuit-breaker==1.7.3`. v1.7.3 adds signed bounded agent warrants, capability attenuation, just-in-time capabilities, offline-verifiable execution manifests, F1-F6 state-machine fixes, incremental trajectory evaluation, and no new package dependency.
 
 A separate owner service holds resources, credentials, policy, and approval authority. Agents request typed file operations, owner-registered SQLite maintenance, and exact S3-compatible publication. Single-use approvals, cumulative file/row/export-byte budgets, and uncertain execution persist through restart. Supported transformations preserve labels; only the owner can declassify reviewed bytes. Signed evidence supports independent retention and verification.
 
@@ -33,13 +33,15 @@ The owner route requires Python 3.11+ on Linux/macOS. Protected deployment requi
 
 Existing typed Workflow and workflow-mcp tools remain supported. The owner MCP client adds separated authority. Native hooks rely on their host, and the legacy proxy does not own RuntimeGate's execution lifecycle. Host configuration/SDK paths are tested; native desktop hosts and live AWS are not certified. Outcomes ALLOW, BLOCK, UNKNOWN, ERROR, and PENDING_APPROVAL remain distinct; only ALLOW authorizes execution.
 
-Published v1.7.2 evidence records 723 regression tests plus 444 subtests, 133 legacy live checks, 37 MinIO observed-effect checks, and 8 separate-UID Linux isolation checks. These are finite synthetic acceptance results, not certification. Website policy and approval examples were freshly recorded from v1.7.2 on November 11; the existing video is explicitly a historical v1.7.0 recording. Browser interactions do not execute commands.
+Published v1.7.3 evidence records 741 regression tests plus 444 subtests, appsec 133/133, owner smoke, package smoke, MCP SDK smoke, local demo, authoritative build, TestPyPI gate, public PyPI fresh-install smoke, and tagged publish workflow. Historical v1.7.2 evidence separately records 723 regression tests plus 444 subtests, 133 legacy live checks, 37 MinIO observed-effect checks, and 8 separate-UID Linux isolation checks. These are finite synthetic acceptance results, not certification. Website policy and approval examples were recorded from v1.7.2 on November 11; v1.7.3 does not retroactively re-record them. The existing video is explicitly a historical v1.7.0 recording. Browser interactions do not execute commands.
 
 - [Project and owner workflow](https://sagarchhatrala.github.io/agent-circuit-breaker/#owner)
 - [Structured capabilities and limits](https://sagarchhatrala.github.io/agent-circuit-breaker/project.json)
-- [Release and execution evidence](https://github.com/sagarchhatrala/agent-circuit-breaker/releases/tag/v1.7.2)
-- [Owner guide](https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.2/docs/OWNER_SERVICE.md)
-- [PyPI package](https://pypi.org/project/agent-circuit-breaker/1.7.2/)
+- [Release and execution evidence](https://github.com/sagarchhatrala/agent-circuit-breaker/releases/tag/v1.7.3)
+- [v1.7.3 release notes](https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/releases/v1.7.3.md)
+- [Warrants & manifests](https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/WARRANTS_AND_MANIFESTS.md)
+- [Owner guide](https://github.com/sagarchhatrala/agent-circuit-breaker/blob/v1.7.3/docs/OWNER_SERVICE.md)
+- [PyPI package](https://pypi.org/project/agent-circuit-breaker/1.7.3/)
 - [FAUN.toolbox listing and scorecard](https://faun.dev/toolbox/agent-circuit-breaker/)
 
 ### Horizon Agent Containment (HAC)
